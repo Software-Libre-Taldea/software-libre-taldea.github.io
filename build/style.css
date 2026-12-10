@@ -99,6 +99,11 @@ a:hover {
     font-style: italic;
 }
 
+p {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
 footer {
     margin: 10px;
     text-align: center;
