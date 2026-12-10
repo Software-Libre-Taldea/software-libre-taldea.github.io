@@ -112,3 +112,30 @@ footer {
 .title {
     text-align: center;
 }
+
+table {
+    table-layout: auto;
+    width: 100%;
+    text-align: left;
+    vertical-align: top;
+}
+
+th:first-child {
+    white-space: nowrap;
+}
+
+td:first-child {
+    white-space: nowrap;
+}
+
+th:last-child {
+    text-align: right;
+}
+
+td:last-child {
+    text-align: right;
+}
+
+td {
+    vertical-align: top;
+}

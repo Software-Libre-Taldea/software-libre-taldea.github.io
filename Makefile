@@ -5,6 +5,7 @@ EKITALDIAK=build/ekitaldiak/laugarren-ekitaldia.html \
 HTML=build/index.html \
      build/faq.html \
      build/fanzine.html \
+     build/kontuak.html \
      build/ekitaldiak/index.html \
      $(EKITALDIAK)
 
@@ -20,6 +21,10 @@ build/faq.html: pages/faq.html
 
 build/fanzine.html: pages/fanzine.html
 	cp pages/fanzine.html build/fanzine.html
+	python3 tools/apply_template.py --type empty $@
+
+build/kontuak.html: pages/kontuak.html
+	cp pages/kontuak.html build/kontuak.html
 	python3 tools/apply_template.py --type empty $@
 
 build/ekitaldiak/index.html: $(EKITALDIAK)
