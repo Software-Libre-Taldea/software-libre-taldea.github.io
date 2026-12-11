@@ -24,6 +24,24 @@ img {
     src: url(RobotoMono-VariableFont_wght.ttf);
 }
 
+button {
+    all: unset;
+    appearance: none;
+    color: var(--text-link);
+    text-decoration: underline;
+    font-style: italic;
+}
+
+button:hover {
+    all: unset;
+    appearance: none;
+    color: #fcff41;
+    background-color: var(--background2);
+    text-decoration: underline;
+    font-style: italic;
+    cursor: pointer;
+}
+
 body {
     background-color: var(--background2);
     margin: 20px auto;
@@ -138,4 +156,18 @@ td:last-child {
 
 td {
     vertical-align: top;
+}
+
+dialog {
+    outline: none;
+    border: none;
+    width: 80%;
+    height: 80%;
+    max-width: none; /* overrides browser default max-width constraints */
+    max-height: none;
+    margin: auto; /* centers modal dialogs in the top layer */
+    padding: 20px;
+    overflow: auto;
+    background-color: var(--background1);
+    box-shadow: 10px 10px;
 }
